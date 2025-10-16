@@ -1,0 +1,123 @@
+/*RESET DE MARGENES Y PADDING PARA ASEGURAR UN DISEEÑO CONSISTE*/
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+}
+/*ESTILOS GLOBALES PARA EL CUERPO DE LA PAGINA*/
+body {
+	FONT-FAMILY:Algerian; /*tipo de letra estandar*/
+	background-color: #68F29B;/*fondo gris claro*/
+	color: #333;/*texto oscuro para mejorar la legibilidad
+	line-height:1,6;/*espasio entre lineas de texto*/
+}
+
+
+body {
+	FONT-FAMILY:Arial,sans-serif; /*tipo de letra estandar*/
+	background-color: #68F29B;/*fondo gris claro*/
+	color: #333;/*texto oscuro para mejorar la legibilidad
+	line-height:1,6;/*espasio entre lineas de texto*/
+}
+
+
+
+
+
+
+
+
+/*estilos para el envabezado*/
+header{
+background-color: #F2B80A;/*fondo oscuro para el encabezado*/
+color: #7ccf35;/*texto blanco*/
+padding: 20px;/*espasio interno*/
+text-align: center;/*centrar el texto*/
+}
+header h1{
+font-size: 36px;/*tamaño grande para el titulo principal*/
+margin-bottom: 10px;/*separacion entre el titulo y la navegacion*/
+}
+/*estilos para la navegacion*/
+header nav ul {
+	list-style:none;/*eliminar los puntos de la lista*/
+	 
+}
+header nav ul li{
+display:inline;/*colocar los elementos en linea*/
+margin:0 15px;/*espasio estre los elementos en lista*/
+}
+header nav ul li a{
+color: #F2E30A;/*color blanco para los enlces */
+tex-decoration:none;/*quitar subrayado de los enlaces*/
+font-size:18px;/*tamaño de texto adecuado para los enlaces*/
+}
+header nav ul li a:hover {
+    text-decoration: underline; /* Subrayado al pasar el ratón por encima */
+}
+
+/* Estilos para la sección de productos */
+#PRODUCTOS {
+    margin: 40px auto; /* Espaciado superior e inferior */
+    max-width: 1200px; /* Ancho máximo de la sección */
+    text-align: center; /* Centrar los textos */
+}
+
+#PRODUCTO h2 {
+    font-size: 30px; /* Tamaño de fuente grande para el subtítulo */
+    margin-bottom: 20px; /* Separación entre el subtítulo y los productos */
+}
+
+/* Estilos para cada producto */
+.PRODUCTO {
+    display: inline-block; /* Los productos estarán en línea */
+    width: 45%;/* Cada producto ocupa el 23% del ancho */
+    margin: 20px 2.5%; /* Espaciado entre los productos */
+    background-color: #948FFA; /* Fondo blanco para cada producto */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Sombra sutil para dar profundidad */
+    padding: 20px; /* Espaciado interno en los productos */
+    text-align:center; /* Centrar el contenido del producto */
+}
+
+.PRODUCTO img {
+    width: 100%; /* Las imágenes ocuparán todo el ancho disponible */
+    max-width: 200px; /* Limitar el tamaño máximo de las imágenes */
+    height: auto; /* Mantener la proporción de las imágenes */
+}
+
+.PRODUCTO h3 {
+    font-size: 24px; /* Tamaño adecuado para el nombre del producto */
+    margin: 10px 0; /* Separación entre el nombre y el precio */
+}
+
+producto p {
+    font-size: 18px; /* Tamaño adecuado para el precio */
+    margin: 10px 0; /* Color gris para el precio */
+}
+
+.PRODUCTO button {
+    padding: 10px 20px; /* Espaciado dentro del botón */
+    font-size: 18px; /* Tamaño del texto del botón */
+    background-color: #333; /* Fondo oscuro para el botón */
+    color: #fff; /* Texto blanco */
+    border:none; /* Quitar el borde del botón */
+    cursor: pointer; /* Cambiar el cursor al pasar por encima */
+    margin-top: 10px; /* Separación superior */
+}
+
+.PRODUCTO button:hover {
+    background-color: #555; /* Cambiar el fondo cuando se pasa el ratón por encima */
+}
+
+/* Estilos para el pie de página */
+footer {
+    background-color: #333; /* Fondo oscuro en el pie de página */
+    color: #ffa2a2; /* Texto blanco */
+    padding: 20px; /* Espaciado interno del pie de página */
+    text-align: center; /* Centrado del contenido de página */
+    margin-top: 40px; /* Separación del contenido principal */
+}
+
+footer p {
+    font-size: 14px; /* Tamaño de fuente pequeño para el texto del pie */
+}
